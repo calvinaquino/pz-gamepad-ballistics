@@ -1,0 +1,185 @@
+VERSION = 1,
+
+-- ============================================
+-- TARGETING
+-- ============================================
+
+option GamepadBallistics.TargetingCone
+{
+    type = integer,
+    min = 10,
+    max = 60,
+    default = 30,
+    page = GamepadBallistics,
+    translation = GB_TargetingCone,
+}
+
+-- ============================================
+-- RANGE
+-- ============================================
+
+option GamepadBallistics.MaxRangeMult
+{
+    type = double,
+    min = 0.0,
+    max = 5.0,
+    default = 1.0,
+    page = GamepadBallistics,
+    translation = GB_MaxRangeMult,
+}
+
+option GamepadBallistics.MaxRangeAdd
+{
+    type = double,
+    min = -50.0,
+    max = 50.0,
+    default = 0.0,
+    page = GamepadBallistics,
+    translation = GB_MaxRangeAdd,
+}
+
+-- ============================================
+-- SPREAD (Shotgun cone)
+-- ============================================
+
+option GamepadBallistics.SpreadConeMult
+{
+    type = double,
+    min = 0.0,
+    max = 5.0,
+    default = 1.0,
+    page = GamepadBallistics,
+    translation = GB_SpreadConeMult,
+}
+
+option GamepadBallistics.SpreadConeAdd
+{
+    type = double,
+    min = -30.0,
+    max = 30.0,
+    default = 0.0,
+    page = GamepadBallistics,
+    translation = GB_SpreadConeAdd,
+}
+
+-- ============================================
+-- HIT CHANCE
+-- ============================================
+
+option GamepadBallistics.BaseHitMult
+{
+    type = double,
+    min = 0.0,
+    max = 5.0,
+    default = 1.0,
+    page = GamepadBallistics,
+    translation = GB_BaseHitMult,
+}
+
+option GamepadBallistics.BaseHitAdd
+{
+    type = double,
+    min = -50.0,
+    max = 50.0,
+    default = 0.0,
+    page = GamepadBallistics,
+    translation = GB_BaseHitAdd,
+}
+
+option GamepadBallistics.SkillHitMult
+{
+    type = double,
+    min = 0.0,
+    max = 5.0,
+    default = 1.0,
+    page = GamepadBallistics,
+    translation = GB_SkillHitMult,
+}
+
+option GamepadBallistics.SkillHitAdd
+{
+    type = double,
+    min = -10.0,
+    max = 10.0,
+    default = 0.0,
+    page = GamepadBallistics,
+    translation = GB_SkillHitAdd,
+}
+
+-- ============================================
+-- CRITICAL CHANCE
+-- ============================================
+
+option GamepadBallistics.BaseCritMult
+{
+    type = double,
+    min = 0.0,
+    max = 5.0,
+    default = 1.0,
+    page = GamepadBallistics,
+    translation = GB_BaseCritMult,
+}
+
+option GamepadBallistics.BaseCritAdd
+{
+    type = double,
+    min = -50.0,
+    max = 50.0,
+    default = 0.0,
+    page = GamepadBallistics,
+    translation = GB_BaseCritAdd,
+}
+
+option GamepadBallistics.SkillCritMult
+{
+    type = double,
+    min = 0.0,
+    max = 5.0,
+    default = 1.0,
+    page = GamepadBallistics,
+    translation = GB_SkillCritMult,
+}
+
+option GamepadBallistics.SkillCritAdd
+{
+    type = double,
+    min = -10.0,
+    max = 10.0,
+    default = 0.0,
+    page = GamepadBallistics,
+    translation = GB_SkillCritAdd,
+}
+
+-- ============================================
+-- DAMAGE
+-- ============================================
+
+option GamepadBallistics.DamageMult
+{
+    type = double,
+    min = 0.0,
+    max = 5.0,
+    default = 1.0,
+    page = GamepadBallistics,
+    translation = GB_DamageMult,
+}
+
+option GamepadBallistics.DamageAdd
+{
+    type = double,
+    min = -10.0,
+    max = 10.0,
+    default = 0.0,
+    page = GamepadBallistics,
+    translation = GB_DamageAdd,
+}
+
+option GamepadBallistics.CritDamageMult
+{
+    type = double,
+    min = 0.0,
+    max = 5.0,
+    default = 1.0,
+    page = GamepadBallistics,
+    translation = GB_CritDamageMult,
+}
